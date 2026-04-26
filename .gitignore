@@ -1,0 +1,13 @@
+build/
+Debug/
+Release/
+.settings/
+.metadata/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.launch
+.DS_Store
